@@ -1,0 +1,4 @@
+torch.save(
+    model.state_dict(),
+    'checkpoints/bank_ann.pth'
+)
